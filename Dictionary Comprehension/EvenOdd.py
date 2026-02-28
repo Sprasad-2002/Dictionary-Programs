@@ -1,0 +1,1 @@
+print({val:'Even' if val%2==0 else 'Odd' for val in range(1,11)})
